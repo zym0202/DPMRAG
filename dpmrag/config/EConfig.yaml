@@ -1,0 +1,39 @@
+model_config:
+  service_provider: localLLM
+  base_url: http://localhost:11434/v1/
+  model_name: qwen3:8b
+  api_keys: null
+  temperature: 0.5
+  max_tokens: 10000
+  rate_limit: 40
+embedding_config:
+  service_provider: localEmbedding
+  embedding_model_name: sentence-transformers/all-MiniLM-L6-v2
+  api_keys: null
+  rate_limit: 20
+config:
+  main_folder: runtime/wiki
+  language: English
+  docu_type: json
+  chunk_size: 1048
+  embedding_batch_size: 50
+  use_tqdm: false
+  use_rich: true
+  dim: 384
+  url: 127.0.0.1
+  port: 5000
+  topk: 5
+  hop: 4
+  long_hop: 6
+  candidate_limit: 50
+  intermediate_limit: 20
+  entity_match_topk: 1
+  score_batch_size: 20
+  long_path_score_threshold: 5
+  long_path_score_bonus: 10
+  memory_depth: 2
+  reflection_retries: 1
+  score_retries: 3
+  short_plan_hops: 1
+  node_text_topk: 3
+  first_node_weight: 2.0
